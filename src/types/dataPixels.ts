@@ -1,0 +1,4 @@
+{
+  "pixels": Pixel[],
+  "timers": Timer[]
+}
